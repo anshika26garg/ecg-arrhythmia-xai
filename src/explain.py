@@ -7,6 +7,8 @@ Native TensorFlow/Keras implementation without third-party dependencies.
 """
 
 import numpy as np
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 import matplotlib.collections as mcoll
 import tensorflow as tf

@@ -6,6 +6,8 @@ for the MIT-BIH Arrhythmia Dataset (AAMI EC57 standard).
 import os
 import numpy as np
 import pandas as pd
+import matplotlib
+matplotlib.use('Agg')
 import matplotlib.pyplot as plt
 from sklearn.utils.class_weight import compute_class_weight
 
