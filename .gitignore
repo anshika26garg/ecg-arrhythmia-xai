@@ -1,0 +1,33 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.env
+venv/
+env/
+.venv/
+.pytest_cache/
+.ipynb_checkpoints/
+
+# Node & Frontend Build
+node_modules/
+frontend/node_modules/
+dist/
+frontend/dist/
+.vite/
+frontend/.vite/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# Datasets (Excluded due to size: mitbih_train.csv 411MB, mitbih_test.csv 102MB)
+mitbih_train.csv
+mitbih_test.csv
+*.zip
+*.tar.gz
+
+# Explicitly Include Serialized Model Weights & Artifacts
+!arrhythmia_model.keras
+!arrhythmia_model.weights.h5
+!*.png
