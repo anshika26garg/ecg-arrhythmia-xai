@@ -128,6 +128,12 @@ def generate_clinical_explanation(pred_class: int, peak_time_ms: float, max_scor
         )
 
 
+initialize_sample_library()
+
+@app.route("/", methods=["GET"])
+def home():
+    return jsonify({"status": "online", "message": "CardioXAI Backend is running"})
+
 @app.route("/api/health", methods=["GET"])
 def health_check():
     return jsonify({
